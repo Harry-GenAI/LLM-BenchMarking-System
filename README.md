@@ -1,4 +1,4 @@
-# Project-05-LLM-BenchMarking-System
+# Project-03-LLM-BenchMarking-System
 
 LLM BenchMarking System is a small RAG benchmarking project that compares multiple LLMs on the same knowledge base, tracks latency and cost, and then evaluates the generated answers with RAGAS. The project shows how to build a simple retrieval pipeline, run repeatable model comparisons, store the results, and review quality metrics in a clean workflow.
 
