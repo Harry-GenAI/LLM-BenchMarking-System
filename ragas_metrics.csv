@@ -1,0 +1,5 @@
+Model Name,Context Precision,Context Recall,Faithfulness,Answer Relevancy
+gpt_mini,0.94,1.0,0.83,0.88
+gpt_pro,0.94,1.0,1.0,0.88
+gpt_pro,0.94,1.0,1.0,0.88
+claude,0.94,1.0,0.79,0.9

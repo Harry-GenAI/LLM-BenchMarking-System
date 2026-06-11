@@ -1,0 +1,5 @@
+Model,Avg_latency(sec),Total Tokens,Total Cost($)
+gpt_mini,2.29,353,0.00008940
+gpt_pro,1.19,355,0.00151000
+gpt_pro,1.28,355,0.00151000
+claude,1.94,549,0.00037825

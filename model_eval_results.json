@@ -1,0 +1,114 @@
+[
+  {
+    "model": "gpt_mini",
+    "avg_latency": 2.29,
+    "cost": 8.939999999999999e-05,
+    "tokens": 353,
+    "answers": [
+      "LangChain is a framework for developing applications powered by large language models.",
+      "LangChain helps developers build applications powered by large language models.",
+      "Retrieval Augmented Generation (RAG) is a technique that enhances the accuracy of language models by retrieving relevant documents from external knowledge bases before generating responses. This approach allows the model to incorporate up-to-date information and context, improving the quality and relevance of the generated output."
+    ],
+    "contexts": [
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "Retrieval Augmented Generation (RAG) improves LLM accuracy by retrieving",
+        "and context recall.",
+        "relevant documents from external knowledge bases before generating responses."
+      ]
+    ]
+  },
+  {
+    "model": "gpt_pro",
+    "avg_latency": 1.19,
+    "cost": 0.00151,
+    "tokens": 355,
+    "answers": [
+      "LangChain is a framework for developing applications powered by large language models.",
+      "LangChain helps developers build applications powered by large language models.",
+      "Retrieval Augmented Generation (RAG) is a method that enhances the accuracy of large language models (LLMs) by retrieving relevant documents from external knowledge bases before generating responses. This approach helps in providing more accurate and contextually relevant answers by incorporating additional information from these external sources."
+    ],
+    "contexts": [
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "Retrieval Augmented Generation (RAG) improves LLM accuracy by retrieving",
+        "and context recall.",
+        "relevant documents from external knowledge bases before generating responses."
+      ]
+    ]
+  },
+  {
+    "model": "gpt_pro",
+    "avg_latency": 1.28,
+    "cost": 0.00151,
+    "tokens": 355,
+    "answers": [
+      "LangChain is a framework for developing applications powered by large language models.",
+      "LangChain helps developers build applications powered by large language models.",
+      "Retrieval Augmented Generation (RAG) is a method that enhances the accuracy of large language models (LLMs) by retrieving relevant documents from external knowledge bases before generating responses. This approach helps in providing more accurate and contextually relevant answers by incorporating additional information from these external sources."
+    ],
+    "contexts": [
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "Retrieval Augmented Generation (RAG) improves LLM accuracy by retrieving",
+        "and context recall.",
+        "relevant documents from external knowledge bases before generating responses."
+      ]
+    ]
+  },
+  {
+    "model": "claude",
+    "avg_latency": 1.94,
+    "cost": 0.00037825,
+    "tokens": 549,
+    "answers": [
+      "LangChain is a framework for developing applications powered by large language models. It provides a set of abstractions and tools to make it easier to build applications with large language models.",
+      "LangChain helps developers build applications powered by large language models. It provides a framework for building these types of applications.",
+      "Retrieval Augmented Generation (RAG) is a technique that improves the accuracy of large language models (LLMs) by retrieving relevant documents from external knowledge bases and using that information to generate more informed and contextual responses.\n\nThe key aspects of RAG are:\n\n1. Retrieving: RAG models retrieve relevant documents or information from external knowledge sources before generating a response.\n\n2. Context recall: The retrieved information is then used to provide additional context and knowledge to the language model, allowing it to generate responses that are more accurate and grounded in relevant facts.\n\nBy combining the language modeling capabilities of LLMs with the retrieval of external information, RAG can produce responses that are more coherent, factual, and tailored to the specific context of the user's query or conversation."
+    ],
+    "contexts": [
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "LangChain is a framework for developing applications powered by large language models.",
+        "LangSmith provides observability for LLM applications including tracing,",
+        "RAGAS is an evaluation framework designed specifically for RAG pipelines."
+      ],
+      [
+        "Retrieval Augmented Generation (RAG) improves LLM accuracy by retrieving",
+        "and context recall.",
+        "relevant documents from external knowledge bases before generating responses."
+      ]
+    ]
+  }
+]

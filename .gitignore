@@ -1,0 +1,7 @@
+__pycache__/
+other/
+venv/
+venv_model_eval/
+.env
+venv_ragas/
+prac.py
