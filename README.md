@@ -120,7 +120,7 @@ Clone the repository:
 
 ```bash
 git clone <your-repo-url>
-cd P4_cost_analyzer
+cd LLM_Bench_Marking_System
 ```
 
 Create and activate a virtual environment:
